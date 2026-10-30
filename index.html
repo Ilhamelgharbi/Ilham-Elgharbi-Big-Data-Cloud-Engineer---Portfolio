@@ -13,6 +13,7 @@
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 <style>
 :root{--bg:#0b0c0e;--bg2:#121316;--bd:rgba(255,255,255,.09);--tx:#f2f2f2;--mu:#80848c;--dim:#a9adb5;--ac:#00d4ff;--ac2:#8b5cf6}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -42,14 +43,18 @@ h2{font-size:clamp(26px,3.6vw,34px)}.ss{color:var(--dim);margin:8px 0 34px;max-w
 .sg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .sc{background:var(--bg2);border:1px solid var(--bd);border-top:3px solid var(--k);border-radius:12px;padding:20px}
 .sc h3{font-size:15px;margin-bottom:14px;display:flex;align-items:center;gap:10px}.sc h3 i{font:normal 700 11px 'JetBrains Mono';background:var(--k);color:#000;border-radius:6px;padding:3px 7px}
-.row{display:flex;flex-wrap:wrap;gap:7px}.chip{font-size:12.5px;padding:5px 11px;border-radius:7px;background:rgba(255,255,255,.06);border:1px solid var(--bd)}
+.row{display:flex;flex-wrap:wrap;gap:7px}.chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;padding:5px 11px;border-radius:7px;background:rgba(255,255,255,.06);border:1px solid var(--bd)}
+.chip i.devicon,.chip i[class^=devicon]{font-size:16px;line-height:1;display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;padding:2px 3px;border-radius:5px;background:rgba(255,255,255,.94);text-shadow:none;flex-shrink:0}.chip .bdg{font:700 8px 'JetBrains Mono';background:var(--k);color:#000;border-radius:4px;min-width:16px;height:16px;padding:0 2px;display:inline-flex;align-items:center;justify-content:center}
+.lg{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:flex-end}.lg span{display:inline-flex;align-items:center;gap:5px}
 .chip.b{background:none;color:var(--dim)}.chip.l{background:none;border-style:dashed;color:var(--dim)}
+.chip.b i,.chip.l i,.chip.b .bdg,.chip.l .bdg{opacity:.75}
 .flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.flt button{background:var(--bg2);border:1px solid var(--bd);color:var(--dim);border-radius:99px;padding:7px 16px;font:13px 'DM Sans';cursor:pointer}.flt button small{opacity:.6;margin-left:4px}.flt button:hover{border-color:var(--ac)}.flt button.on{background:var(--ac);color:#000;border-color:var(--ac)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:var(--bg2);border:1px solid var(--bd);border-radius:12px;padding:22px;display:flex;flex-direction:column}.card:hover{border-color:rgba(255,255,255,.22)}.card.f{grid-column:span 2;background:linear-gradient(135deg,#14161a,#0e1620)}
-.card h3{font-size:17px}.card em{font:11px 'JetBrains Mono';color:var(--ac);font-style:normal;margin:4px 0 12px}
+.project-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.project-type{display:inline-flex;align-items:center;gap:7px;font:10px 'JetBrains Mono';letter-spacing:.8px;text-transform:uppercase;color:var(--ac);border:1px solid rgba(0,212,255,.2);background:rgba(0,212,255,.06);border-radius:99px;padding:5px 9px}.project-type:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}.project-no{font:11px 'JetBrains Mono';color:var(--mu)}
+.card h3{font-size:17px;margin-bottom:2px}.card em{font:11px 'JetBrains Mono';color:var(--ac);font-style:normal;margin:4px 0 12px}
 .card ul,.tl{list-style:none;flex:1}.card li,.tl li{font-size:13.5px;color:var(--dim);padding:2px 0 2px 15px;position:relative}.card li:before,.tl li:before{content:"→";position:absolute;left:0;color:var(--ac)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.tag{font:11px 'JetBrains Mono';padding:3px 9px;border-radius:99px;border:1px solid var(--bd);color:var(--mu)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.tag{display:inline-flex;align-items:center;gap:6px;font:11px 'JetBrains Mono';padding:4px 9px;border-radius:99px;border:1px solid var(--bd);color:var(--mu);background:rgba(255,255,255,.025)}.tag i{font-size:14px;line-height:1;display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:2px 3px;border-radius:5px;background:#fff;color:#20242a;text-shadow:none;flex-shrink:0}.tag .bdg{font:700 8px 'JetBrains Mono';background:rgba(0,212,255,.13);color:#70eaff;border:1px solid rgba(0,212,255,.28);border-radius:4px;min-width:19px;height:19px;padding:0 2px;display:inline-flex;align-items:center;justify-content:center}
 .card a{margin-top:14px;font-size:12.5px;color:var(--dim);text-decoration:none}.card a:hover{color:var(--ac)}
 .tlw{border-left:2px solid var(--bd);margin-left:6px}.it{position:relative;padding:0 0 28px 26px}.it:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ac)}
 .it h3{font-size:17px}.it .d{font:11px 'JetBrains Mono';color:var(--ac);margin:3px 0 10px}.it small{display:block;color:var(--mu);font-size:13px}
@@ -57,42 +62,63 @@ h2{font-size:clamp(26px,3.6vw,34px)}.ss{color:var(--dim);margin:8px 0 34px;max-w
 .pill{display:inline-block;font-size:12px;border-radius:99px;padding:3px 11px;margin-top:14px;background:rgba(34,197,94,.12);color:#22c55e;border:1px solid rgba(34,197,94,.25)}.pill.up{background:rgba(139,92,246,.12);color:#a78bfa;border-color:rgba(139,92,246,.3)}
 .cl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cl a{background:var(--bg2);border:1px solid var(--bd);border-radius:10px;padding:16px 18px;color:var(--tx);text-decoration:none;font-size:14px}.cl a:hover{border-color:var(--ac)}.cl a{display:flex;align-items:center;gap:14px}.cl svg{color:var(--ac);flex-shrink:0}.cl span{display:block;font-size:12px;color:var(--mu)}
 footer{border-top:1px solid var(--bd);padding:26px 0;color:var(--mu);font-size:12px;text-align:center}
-@media(max-width:820px){#bt{display:block}.menu{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--bg);padding:10px 24px 16px;border-bottom:1px solid var(--bd)}.menu.open{display:flex}.menu a.cta{margin:6px 0 0;text-align:center}
-.g2,.sg,.grid,.tg,.cl{grid-template-columns:1fr}.card.f{grid-column:span 1}}
+@media(max-width:900px){
+  .c{padding-left:22px;padding-right:22px}
+  .sg{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card.f{grid-column:span 2}
+  .g2{gap:28px}
+}
+@media(max-width:820px){
+  #bt{display:block}.menu{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--bg);padding:10px 24px 16px;border-bottom:1px solid var(--bd)}.menu.open{display:flex}.menu a.cta{margin:6px 0 0;text-align:center}
+  .g2{grid-template-columns:1fr}.tg{grid-template-columns:1fr}.cl{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  html{scroll-padding-top:64px}.c{padding-left:18px;padding-right:18px}
+  section{padding:66px 0}#home{padding:112px 0 64px}
+  .sg,.grid,.cl{grid-template-columns:1fr}.card.f{grid-column:span 1}
+  .card{padding:19px}.sc{padding:17px}
+  .btns{display:grid;grid-template-columns:1fr 1fr}.btns .btn{text-align:center;padding:11px 12px}
+  .facts{gap:7px}.facts span{font-size:12px}
+  .flt{gap:7px}.flt button{padding:7px 12px;font-size:12px}
+  .kv{align-items:flex-start;flex-direction:column;gap:5px}.kv b{text-align:left}.lg{justify-content:flex-start}
+  h1{font-size:clamp(34px,10vw,46px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
 <nav><div class="c"><a href="#home" class="logo">IE<span>.</span></a><button id="bt" aria-label="Menu">☰</button>
-<div class="menu" id="mn"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#academic">Academic</a><a href="#training">Training</a><a href="#contact" class="cta">Contact</a></div></div></nav>
+<div class="menu" id="mn"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#academic">Education</a><a href="#training">Training</a><a href="#contact" class="cta">Contact</a></div></div></nav>
 
 <section id="home"><div class="c">
 <div class="badge">Seeking a 6-month PFE · from February 2027</div>
 <h1>Ilham <span>Elgharbi</span></h1>
-<p class="role">Data Engineering &amp; AI student. I build data pipelines (Airflow, Spark, Kafka, PostgreSQL) and ML / LLM applications (RAG, agents, FastAPI, Docker).</p>
+<p class="role">Master’s student in Big Data &amp; Cloud Computing, building data pipelines, distributed data platforms and AI applications — from Airflow and Spark workflows to RAG systems and FastAPI services.</p>
 <div class="facts"><span>Master Big Data &amp; Cloud Computing</span><span>Casablanca, Morocco</span><span>Open to France &amp; Morocco</span></div>
 <div class="btns"><a href="#projects" class="btn">View projects</a><a href="https://github.com/Ilhamelgharbi" class="btn s" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/ilham-el-gharbi/" class="btn s" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ilhamelgharbi3@gmail.com" class="btn s">Email me</a></div>
 </div></section>
+
+<section id="projects"><div class="c">
+<div class="lab">Projects</div><h2>What I've built</h2><p class="ss">Selected work across data engineering, machine learning and AI. Filter by domain to explore all 12 projects.</p>
+<div class="flt" id="fl" aria-label="Filter projects"></div><div class="grid" id="pj" aria-live="polite"></div></div></section>
+
+<section id="skills"><div class="c">
+<div class="lab">Skills</div><h2>Tech stack</h2><p class="ss">Grouped by area, and marked by how I use each one.</p>
+<div class="leg"><span>■ Used in projects</span><span>□ Basics / coursework</span><span>┄ Learning</span><span>Tool logos where available · initials otherwise</span></div>
+<div class="sg" id="sk"></div></div></section>
 
 <section id="about"><div class="c">
 <div class="lab">About</div><h2>Who I am</h2><p class="ss">A student who learns by building: tested pipelines, tracked ML experiments and deployed apps.</p>
 <div class="g2"><div>
 <p>I am a Master's student in Big Data &amp; Cloud Computing at FSAC, Université Hassan II (Casablanca), focused on data engineering: ELT pipelines, orchestration, data quality and distributed processing.</p>
-<p>In 2025–2026 I completed the Simplon Maghreb AI Developer programme, where I built an LLM/RAG application, ML projects with MLflow and a tested Airflow pipeline. I am extending this with a team lakehouse project and a Google Cloud data engineering bootcamp that started in November 2026.</p>
+<p>In 2025–2026 I completed the Simplon Maghreb AI Developer programme, where I built an LLM/RAG application, ML projects with MLflow and a tested Airflow pipeline. I am extending this with a team lakehouse project and a Google Cloud-focused data engineering bootcamp scheduled to start in November 2026.</p>
 </div><div class="box">
 <div class="kv"><span>Looking for</span><b>PFE · 6 months · Feb 2027</b></div>
 <div class="kv"><span>Roles</span><b>Data Engineer · AI Engineer</b></div>
 <div class="kv"><span>Location</span><b>Casablanca · France / Morocco</b></div>
-<div class="kv"><span>Languages</span><b>Arabic · French B2 · English B2 · Italian A1</b></div>
+<div class="kv"><span>Languages</span><b class="lg"><span><svg width="20" height="14" viewBox="0 0 20 14"><rect width="20" height="5" fill="#007A3D"/><rect y="5" width="20" height="4" fill="#FFFFFF"/><rect y="9" width="20" height="5" fill="#C8102E"/></svg>Arabic</span><span><svg width="20" height="14" viewBox="0 0 20 14"><rect width="20" height="14" fill="#ED2939"/><rect width="7" height="14" fill="#002395"/><rect x="7" width="6" height="14" fill="#fff"/></svg>French B2</span><span><svg width="20" height="14" viewBox="0 0 20 14"><rect width="20" height="14" fill="#012169"/><polygon points="0,0 20,14 20,11 3,0" fill="#fff"/><polygon points="20,0 0,14 0,11 17,0" fill="#fff"/><polygon points="0,0 20,14 20,12.5 1.5,0" fill="#C8102E"/><polygon points="20,0 0,14 0,11.5 18.5,0" fill="#C8102E"/><rect x="8" width="4" height="14" fill="#fff"/><rect y="5" width="20" height="4" fill="#fff"/><rect x="9" width="2" height="14" fill="#C8102E"/><rect y="6" width="20" height="2" fill="#C8102E"/></svg>English B2</span><span><svg width="20" height="14" viewBox="0 0 20 14"><rect width="7" height="14" fill="#009246"/><rect x="7" width="6" height="14" fill="#fff"/><rect x="13" width="7" height="14" fill="#CE2B37"/></svg>Italian A1</span></b></div>
 </div></div></div></section>
-
-<section id="skills"><div class="c">
-<div class="lab">Skills</div><h2>Tech stack</h2><p class="ss">Grouped by area, and marked by how I use each one.</p>
-<div class="leg"><span>■ Used in projects</span><span>□ Basics / coursework</span><span>┄ Learning</span></div>
-<div class="sg" id="sk"></div></div></section>
-
-<section id="projects"><div class="c">
-<div class="lab">Projects</div><h2>What I've built</h2><p class="ss">Individual projects unless stated otherwise. Filter by area.</p>
-<div class="flt" id="fl"></div><div class="grid" id="pj"></div></div></section>
 
 <section id="academic"><div class="c">
 <div class="lab">Academic</div><h2>University education</h2><p class="ss">Degrees and preparatory studies.</p>
@@ -126,14 +152,14 @@ footer{border-top:1px solid var(--bd);padding:26px 0;color:var(--mu);font-size:1
 <li><b>MLOps:</b> MLflow tracking &amp; registry, GitHub Actions CI/CD, Docker Compose, Prometheus + Grafana, React/Streamlit.</li>
 <li><b>Capstone:</b> MediTrack, built in Agile group sprints and presented to a jury.</li></ul>
 <span class="pill">✓ Completed · certificate obtained</span></div>
-<div class="box"><h3>Data Engineering &amp; AI Bootcamp — Data Maroc</h3><div class="d">Since Nov 2026 · live classes · Google Cloud track</div>
+<div class="box"><h3>Data Engineering &amp; AI Bootcamp — Data Maroc</h3><div class="d">Starting Nov 2026 · live classes · Google Cloud track</div>
 <ul class="tl">
 <li><b>Data engineering:</b> ETL/ELT, batch and streaming, Kimball modelling, Lambda/Kappa, lakes and warehouses, system design.</li>
 <li><b>GCP:</b> BigQuery, Cloud Storage, Cloud Run, Pub/Sub, Cloud Composer, Terraform, Cloud Build, Vertex AI.</li>
 <li><b>Transformation:</b> dbt, advanced SQL, Apache Spark and Databricks.</li>
 <li><b>AI engineering:</b> prompt engineering, RAG and MCP, Pinecone, Gemini API, Google ADK agents.</li>
 <li><b>Capstones:</b> medallion data platform on GCP; end-to-end RAG agent system.</li></ul>
-<span class="pill up">In progress · since November 2026</span></div>
+<span class="pill up">Upcoming · November 2026</span></div>
 </div></div></section>
 
 <section id="contact"><div class="c">
@@ -150,7 +176,28 @@ const SK=[
 ["Backend & DevOps","BD","#f59e0b",["FastAPI","Pydantic","Streamlit","React / TypeScript","Docker / Compose","Git · GitHub Actions","pytest","Prometheus","Grafana","JWT / OAuth2 / Auth0","Linux"],[],[]],
 ["Coursework","CW","#ec4899",[],["Oracle","PL/SQL","Java","C / C++","PHP","R","OOP","UML","Hadoop"],[]],
 ["Learning","LN","#64748b",[],[],["GCP · BigQuery","dbt","Terraform","Databricks"]]];
-document.getElementById('sk').innerHTML=SK.map(([t,i,k,a,b,l])=>`<div class="sc" style="--k:${k}"><h3><i>${i}</i>${t}</h3><div class="row">${a.map(x=>`<span class="chip">${x}</span>`).join("")}${b.map(x=>`<span class="chip b">${x}</span>`).join("")}${l.map(x=>`<span class="chip l">${x}</span>`).join("")}</div></div>`).join("");
+const DV={
+"Python":"python-plain","Bash":"bash-plain","Pandas":"pandas-plain","NumPy":"numpy-plain",
+"Apache Airflow":"apacheairflow-plain","Airflow":"apacheairflow-plain","Spark / PySpark":"apachespark-plain","Spark":"apachespark-plain","PySpark":"apachespark-plain","Apache Kafka":"apachekafka-original","Kafka":"apachekafka-original",
+"SQL":"azuresqldatabase-plain","PostgreSQL":"postgresql-plain","Cassandra":"cassandra-plain",
+"Elasticsearch":"elasticsearch-plain","scikit-learn":"scikitlearn-plain",
+"PyTorch":"pytorch-plain","TensorFlow":"tensorflow-original","FastAPI":"fastapi-plain",
+"Streamlit":"streamlit-plain","React / TypeScript":"react-original","React":"react-original","Docker / Compose":"docker-plain","Docker":"docker-plain",
+"Git · GitHub Actions":"github-original","pytest":"pytest-plain","Prometheus":"prometheus-original",
+"Grafana":"grafana-original","Linux":"linux-plain","Oracle":"oracle-original","Java":"java-plain",
+"C / C++":"cplusplus-plain","PHP":"php-plain","R":"r-plain","Hadoop":"hadoop-plain",
+"GCP · BigQuery":"googlecloud-plain","Terraform":"terraform-plain",
+"MinIO":"minio-original","XGBoost":"xgboost-plain",
+"Pydantic":"pydantic-plain","Jira":"jira-plain","Git":"git-plain",
+"LangChain / LangGraph":"langchain-original","Databricks":"databricks-plain","dbt":"dbt-plain",
+"BigQuery":"googlecloud-plain","Cloud Storage":"googlecloud-plain",
+"Vertex AI":"googlecloud-plain","Pub/Sub":"googlecloud-plain"
+};
+const SV={"UML": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 40 40\"><rect width=\"40\" height=\"40\" rx=\"6\" fill=\"#1C1C1C\"/><text x=\"50%\" y=\"58%\" font-family=\"monospace\" font-size=\"10\" fill=\"#00d4ff\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">UML</text></svg>", "Databricks": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"20\" fill=\"#FF3621\"/><text x=\"50%\" y=\"58%\" font-family=\"monospace\" font-size=\"54\" font-weight=\"bold\" fill=\"white\" dominant-baseline=\"middle\" text-anchor=\"middle\">db</text></svg>", "dbt": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 40 40\"><path d=\"M0 20 L20 0 L40 20 L20 40 Z\" fill=\"#00A3E0\"/></svg>", "NLP": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 40 40\"><circle cx=\"20\" cy=\"20\" r=\"18\" fill=\"#FF6B35\"/><text x=\"50%\" y=\"58%\" font-family=\"monospace\" font-size=\"13\" fill=\"white\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">NLP</text></svg>", "OOP": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 40 40\"><rect width=\"40\" height=\"40\" rx=\"6\" fill=\"#1a1a2e\"/><text x=\"50%\" y=\"58%\" font-family=\"monospace\" font-size=\"9\" fill=\"#7c3aed\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">OOP</text></svg>"};
+const BD={"SQL":"SQL","PL/SQL":"PL","XGBoost":"XG","MinIO":"Mi","Apache Hudi":"Hu","Soda Core":"So","ETL / ELT":"EL","LangChain / LangGraph":"LC","RAG · FAISS":"RAG","Hugging Face":"HF","CLIP":"CL","NLP":"NLP","Pydantic":"Py","JWT / OAuth2 / Auth0":"JWT","OOP":"OOP","UML":"UML","dbt":"dbt","Groq":"GQ","OpenAlex":"OA","FAISS":"FA","KVM/QEMU":"VM","Cloud-init":"CI","Jinja2":"J2","MCP":"MCP","Gemini API":"G","Google ADK":"ADK","MLflow":"ML","Hugging Face":"HF","SQLAlchemy":"SA","LangChain":"LC","LangGraph":"LG","FAISS":"FA","Groq":"GQ","CLIP":"CL","Twilio":"TW","SQLAlchemy":"SA","JWT":"JWT","pytest":"Py","Soda Core":"So","SMOTE":"SM","TF-IDF":"TF","SVM":"SVM","NLTK":"NL","MLlib":"ML","Parquet":"PQ","PostgreSQL":"PG","Cassandra":"Ca","Streamlit":"St"};
+const ic=x=>SV[x]?SV[x]:DV[x]?`<i class="devicon-${DV[x]} colored"></i>`:`<span class="bdg">${BD[x]||x.slice(0,2).toUpperCase()}</span>`;
+const chip=(c,x)=>`<span class="chip${c}">${ic(x)}${x}</span>`;
+document.getElementById('sk').innerHTML=SK.map(([t,i,k,a,b,l])=>`<div class="sc" style="--k:${k}"><h3><i>${i}</i>${t}</h3><div class="row">${a.map(x=>chip("",x)).join("")}${b.map(x=>chip(" b",x)).join("")}${l.map(x=>chip(" l",x)).join("")}</div></div>`).join("");
 const G="https://github.com/Ilhamelgharbi/";
 const PJ=[
 ["MediTrack — medication-adherence AI assistant","Simplon end-of-training project · Agile team sprints",["Built role-based LangChain/LangGraph agents with 21 patient tools and 22 admin/shared tools over a 13-table SQL schema (FastAPI, SQLAlchemy, JWT).","Implemented medical RAG with FAISS and a pill-identification pipeline: CLIP embeddings + FAISS retrieval, vision-LLM reranking, FDA data enrichment.","Exposed a trained heart-disease model as an agent tool; added Twilio WhatsApp reminders, adherence statistics and a React/TypeScript dashboard.","Wrote 360+ automated tests, including agent-evaluation suites; containerised with Docker Compose."],["FastAPI","LangChain","LangGraph","FAISS","Groq","CLIP","React","Docker"],G+"meditrack-project",1],
@@ -165,11 +212,14 @@ const PJ=[
 ["Sentiment Analysis API","Model serving",["Served a pre-trained Hugging Face DistilBERT model through a FastAPI microservice (/predict, /health).","Added a web UI and Gradio demo, 10 pytest tests and a CPU-only Docker image."],["Hugging Face","FastAPI","Docker"],G+"Sentiment-Analysis-AP"],
 ["Diabetes Risk Segmentation","Unsupervised + classification",["Segmented 709 patients into 2 risk profiles with K-Means (elbow method, PCA visualisation).","Trained and tuned SVM/RF/GB/LR classifiers that assign new patients to a profile; Streamlit app. Segmentation, not diagnosis."],["K-Means","PCA","scikit-learn","Streamlit"],G+"Diabetes-Prediction-with-Machine-Learning-Clustering-Classification"],
 ["Football Analytics — PySpark","Data processing",["Processed 24,625 matches (128 teams, 25 seasons) with an explicit schema and Spark SQL.","Ranked teams per season with window functions; wrote Parquet partitioned by season."],["PySpark","Spark SQL","Parquet"],G+"Football-Analytics-Pipeline-with-PySpark"]];
+const P={heart:"M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z",db:"M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4",bolt:"M13 10V3L4 14h7v7l9-11h-7z",shield:"M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z",home:"M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6",chat:"M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z",doc:"M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z",flask:"M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z",mail:"M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z",chart:"M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"};
+const projectTypes=["AI & AGENTS","DATA ENGINEERING","DATA PLATFORM","STREAMING","MLOPS","MACHINE LEARNING","MACHINE LEARNING","DISTRIBUTED ML","NLP","NLP","MACHINE LEARNING","DATA ANALYTICS"];
+const pic=i=>`<div class="project-top"><span class="project-type">${projectTypes[i]||"PROJECT"}</span><span class="project-no">${String(i+1).padStart(2,"0")}</span></div>`;
 const CAT=[["ai","mlops"],["de"],["de"],["de"],["ml","mlops"],["ml","mlops"],["ml","mlops"],["ml","de"],["nlp","ml"],["nlp","mlops"],["ml"],["de"]];
 const FL=[["all","All"],["de","Data engineering"],["ai","AI & agents (LLM/RAG)"],["nlp","NLP"],["ml","Machine learning"],["mlops","MLOps & APIs"]];
 const cnt=v=>v=="all"?PJ.length:CAT.filter(c=>c.includes(v)).length;
-function show(f){document.getElementById('pj').innerHTML=PJ.map((p,i)=>[p,i]).filter(([p,i])=>f=="all"||CAT[i].includes(f)).map(([[t,k,d,tg,l,ft]])=>`<div class="card${ft&&f=="all"?" f":""}"><h3>${t}</h3><em>${k}</em><ul>${d.map(x=>`<li>${x}</li>`).join("")}</ul><div class="tags">${tg.map(x=>`<span class="tag">${x}</span>`).join("")}</div>${l?`<a href="${l}" target="_blank" rel="noopener">GitHub ↗</a>`:""}</div>`).join("");
-document.getElementById('fl').innerHTML=FL.map(([v,n])=>`<button class="${v==f?"on":""}" onclick="show('${v}')">${n} <small>${cnt(v)}</small></button>`).join("")}
+function show(f){document.getElementById('pj').innerHTML=PJ.map((p,i)=>[p,i]).filter(([p,i])=>f=="all"||CAT[i].includes(f)).map(([[t,k,d,tg,l,ft],originalIndex])=>`<article class="card${ft&&f=="all"?" f":""}">${pic(originalIndex)}<h3>${t}</h3><em>${k}</em><ul>${d.map(x=>`<li>${x}</li>`).join("")}</ul><div class="tags">${tg.map(x=>`<span class="tag">${ic(x)}${x}</span>`).join("")}</div>${l?`<a href="${l}" target="_blank" rel="noopener" aria-label="View ${t} on GitHub">GitHub repository ↗</a>`:""}</article>`).join("");
+document.getElementById('fl').innerHTML=FL.map(([v,n])=>`<button type="button" aria-pressed="${v==f}" class="${v==f?"on":""}" onclick="show('${v}')">${n} <small>${cnt(v)}</small></button>`).join("")}
 show("all");
 const bt=document.getElementById('bt'),mn=document.getElementById('mn');bt.onclick=()=>mn.classList.toggle('open');
 mn.querySelectorAll('a').forEach(a=>a.onclick=()=>mn.classList.remove('open'));
